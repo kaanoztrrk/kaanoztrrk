@@ -1,8 +1,8 @@
 <h1 align="center">Merhaba, ben Kaan 👋</h1>
-<h3 align="center">Flutter Developer | Mobile & SaaS Products</h3>
+<h3 align="center">Flutter Developer | Building Mobile Products</h3>
 
 <p align="center">
-İstanbul merkezli, ~5 yıllık deneyime sahip bağımsız (indie) Flutter geliştiricisiyim.
+Fethiye, Muğla merkezli, ~5 yıllık deneyime sahip bağımsız (indie) Flutter geliştiricisiyim.
 Fikirden App Store/Play Store'a kadar ürünleri uçtan uca — mimari, backend, monetizasyon ve yayın dahil — tek başıma tasarlayıp geliştiriyorum.
 </p>
 
@@ -20,7 +20,7 @@ Flutter + BLoC mimarisi, Firebase (Firestore, Cloud Functions, Firebase Auth) al
 - **Poshta UA** — Ukrayna merkezli kurumsal lojistik uygulaması
 - **NullNull** — Play Store'da yayınlanmış müşteri projesi
 
-Portfolyo ve yazılarım: [kaan.codes](https://kaan.codes)
+Portfolyo ve yazılarım: **theviacoder.com** (yakında yayında)
 
 ---
 
