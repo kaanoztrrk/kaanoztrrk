@@ -20,7 +20,7 @@ Flutter + BLoC mimarisi, Firebase (Firestore, Cloud Functions, Firebase Auth) al
 - **Poshta UA** — Ukrayna merkezli kurumsal lojistik uygulaması
 - **NullNull** — Play Store'da yayınlanmış müşteri projesi
 
-Portfolyo ve yazılarım: [theviacoder.com](https://theviacoder.com)
+Portfolyo ve yazılarım: [theviacoder.com](http://theviacoder.com)
 ---
 
 ### 🛠️ Teknoloji ve Araçlar
