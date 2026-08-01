@@ -10,8 +10,12 @@ Fikirden App Store/Play Store'a kadar ürünleri uçtan uca — mimari, backend,
 
 ### 🚀 Şu An Üzerinde Çalıştığım Proje
 
-**Fema Bayi** — LPG dönüşüm bayileri ve teknisyenleri için çoklu kiracılı (multi-tenant) B2B SaaS uygulaması.
-Flutter + BLoC mimarisi, Firebase (Firestore, Cloud Functions, Firebase Auth) altyapısıyla geliştiriliyor.
+**Berber & Güzellik Salonları için SaaS** — Fethiye bölgesindeki salon ve berberlere yönelik randevu ve işletme yönetimi platformu.
+Flutter + BLoC mimarisi, Firebase (Firestore, Cloud Functions, Firebase Auth) altyapısıyla geliştiriliyor. Personel bazlı müsaitlik takvimi ve müşteriye açık online randevu sistemi ana odak.
+
+### ✅ Tamamladığım Projeler
+
+- **Fema Bayi** — LPG dönüşüm bayileri ve teknisyenleri için çoklu kiracılı (multi-tenant) B2B SaaS uygulaması. Flutter + BLoC + Firebase ile uçtan uca geliştirildi, pilot bayi satışları için tamamlandı.
 
 ### 📱 Öne Çıkan Projeler
 
@@ -21,6 +25,7 @@ Flutter + BLoC mimarisi, Firebase (Firestore, Cloud Functions, Firebase Auth) al
 - **NullNull** — Play Store'da yayınlanmış müşteri projesi
 
 Portfolyo ve yazılarım: [theviacoder.com](http://theviacoder.com)
+
 ---
 
 ### 🛠️ Teknoloji ve Araçlar
@@ -64,9 +69,7 @@ Portfolyo ve yazılarım: [theviacoder.com](http://theviacoder.com)
 ### 📊 GitHub İstatistikleri
 
 ![](https://github-readme-stats.vercel.app/api?username=kaanoztrrk&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-
 ![](https://github-readme-streak-stats.herokuapp.com/?user=kaanoztrrk&theme=tokyonight&hide_border=true)
-
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=kaanoztrrk&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
 <sub>README, <a href="https://gprm.itsvg.in">GPRM</a> ile oluşturulmuştur.</sub>
