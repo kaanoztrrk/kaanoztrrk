@@ -1,75 +1,147 @@
-<h1 align="center">Merhaba, ben Kaan 👋</h1>
-<h3 align="center">Flutter Developer | Building Mobile Products</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0175C2,100:02569B&height=180&section=header&text=Kaan%20%C3%96zt%C3%BCrk&fontSize=52&fontColor=ffffff&fontAlignY=35&desc=Flutter%20Developer%20%7C%20Indie%20Product%20Builder&descAlignY=58&descSize=18" width="100%" />
 
 <p align="center">
-Fethiye, Muğla merkezli, ~5 yıllık deneyime sahip bağımsız (indie) Flutter geliştiricisiyim.
-Fikirden App Store/Play Store'a kadar ürünleri uçtan uca — mimari, backend, monetizasyon ve yayın dahil — tek başıma tasarlayıp geliştiriyorum.
+  <a href="https://theviacoder.com"><img src="https://img.shields.io/badge/Portfolyo-theviacoder.com-0175C2?style=flat-square&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kaan-ozturk-theviacoder/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="https://medium.com/@kaanoztrrk411"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" /></a>
+  <a href="https://twitter.com/theviacoder"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" /></a>
+  <a href="https://www.instagram.com/kaan.codes/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=0175C2&center=true&vCenter=true&width=560&lines=Flutter+%2B+BLoC+%2B+Firebase;Fikirden+store'a%2C+u%C3%A7tan+uca+tek+ba%C5%9F%C4%B1na;Yeniden+kullan%C4%B1labilir+dijital+%C3%BCr%C3%BCnler" />
 </p>
 
 ---
 
-### 🚀 Şu An Üzerinde Çalıştığım Proje
+## 👋 Merhaba
 
-**Berber & Güzellik Salonları için SaaS** — Fethiye bölgesindeki salon ve berberlere yönelik randevu ve işletme yönetimi platformu.
-Flutter + BLoC mimarisi, Firebase (Firestore, Cloud Functions, Firebase Auth) altyapısıyla geliştiriliyor. Personel bazlı müsaitlik takvimi ve müşteriye açık online randevu sistemi ana odak.
+~5 yıldır Flutter ile mobil ürün geliştiriyorum. Mimari, backend, monetizasyon ve yayın süreçlerini tek başıma yürütüyorum — yani bir fikri App Store / Play Store'a taşıyan tüm katmanları.
 
-### ✅ Tamamladığım Projeler
+Son dönemde odağımı **yerel B2B SaaS**'tan **uluslararası dağıtılabilir dijital ürünlere** kaydırdım: boilerplate'ler, template'ler ve kendi uygulamalarım.
 
-- **Fema Bayi** — LPG dönüşüm bayileri ve teknisyenleri için çoklu kiracılı (multi-tenant) B2B SaaS uygulaması. Flutter + BLoC + Firebase ile uçtan uca geliştirildi, pilot bayi satışları için tamamlandı.
-
-### 📱 Öne Çıkan Projeler
-
-- **WordV** — Play Store'da yayınlanmış, günlük kelime bulmaca oyunu (Flutter, Cubit, AdMob, IAP)
-- **MatchVest** — TEKNOFEST finalisti proje
-- **Poshta UA** — Ukrayna merkezli kurumsal lojistik uygulaması
-- **NullNull** — Play Store'da yayınlanmış müşteri projesi
-
-Portfolyo ve yazılarım: [theviacoder.com](http://theviacoder.com)
+```dart
+final kaan = Developer(
+  role: 'Flutter Developer',
+  focus: ['Kendi ürünlerim', 'Reusable boilerplate', 'Dijital varlıklar'],
+  stack: ['Flutter', 'BLoC', 'Firebase', 'go_router', 'Hive'],
+  shipping: true,
+);
+```
 
 ---
 
-### 🛠️ Teknoloji ve Araçlar
+## 🔨 Şu An Üzerinde Çalıştıklarım
 
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-![Trello](https://img.shields.io/badge/Trello-%23026AA7.svg?style=for-the-badge&logo=Trello&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-**Odak alanlarım:** BLoC mimarisi, Firebase (Firestore / Cloud Functions / Auth), RevenueCat, AdMob, ASO, uçtan uca ürün geliştirme
+### 🧱 Flutter Business Starter
+Ticari olarak satılabilir bir **Flutter + Firebase boilerplate**'i.
+Auth, rol yönetimi, çoklu dil (ARB), offline-first (Hive), tema sistemi ve BLoC tabanlı temiz mimari.
+
+`CodeCanyon / Gumroad` hedefli
+<br><br>
+    </td>
+    <td width="50%" valign="top">
+
+### ✅ TiDo
+Alışkanlık ve görev takibi uygulaması.
+Offline-first mimari, 5 dilde yerelleştirme, sade ve hızlı bir kullanıcı deneyimi.
+
+`Flutter` · `Hive` · `BLoC`
+<br><br>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### 🎨 theviadesign
+Minimalist printable wall art ve tasarım varlıkları satan **Etsy dijital ürün mağazam**.
+
+`Dijital ürün` · `Etsy`
+<br><br>
+    </td>
+    <td width="50%" valign="top">
+
+### 🌐 theviacoder
+Kişisel markam ve portfolyom. Ürünlerim, yazılarım ve deneyimlerim burada.
+
+[theviacoder.com](https://theviacoder.com)
+<br><br>
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🌐 Bana Ulaşın
+## 📱 Yayınlanmış Uygulamalar
 
-<p align="left">
-<a href="https://www.linkedin.com/in/kaan-ozturk-theviacoder/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/kaan.codes/" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white" />
-</a>
-<a href="https://medium.com/@kaanoztrrk411" target="_blank">
-<img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-</a>
-<a href="https://twitter.com/theviacoder" target="_blank">
-<img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white" />
-</a>
+| Uygulama | Ne yapıyor | Teknoloji | Durum |
+|---|---|---|---|
+| **WordV** | Günlük kelime bulmaca oyunu — çoklu dil, temalar, bildirimler | Flutter · Cubit · AdMob · IAP | 🟢 Play Store'da |
+| **NullNull** | Müşteri projesi | Flutter | 🟢 Play Store'da |
+
+---
+
+## 🗂️ Arşiv & Vaka Çalışmaları
+
+Tamamlanmış, aktif geliştirilmeyen ancak mimari açıdan referans niteliğindeki işler:
+
+<details>
+<summary><b>Detayları gör</b></summary>
+
+<br>
+
+**SalonUp** — Berber ve güzellik salonları için randevu & işletme yönetimi platformu.
+Personel bazlı müsaitlik takvimi, online randevu akışı. 5 salonda pilot denemesi yapıldı.
+`Flutter · BLoC · Firestore · Cloud Functions` — *Vaka çalışması*
+
+**Fema Bayi** — LPG dönüşüm bayileri ve teknisyenleri için multi-tenant B2B SaaS.
+Müşteri, araç, montaj (düzeltme/denetim izi), teknisyen ve katalog modülleri.
+`Flutter · BLoC · Firebase` — *Tamamlandı, arşiv*
+
+**MatchVest** — TEKNOFEST finalisti proje.
+
+**Poshta UA** — Ukrayna merkezli kurumsal lojistik uygulaması.
+
+</details>
+
+---
+
+## 🛠️ Teknoloji
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,firebase,gcp,sqlite,mysql,git,github,figma,postman&perline=10" />
+</p>
+
+**Derinleştiğim alanlar:**
+
+`BLoC / Cubit` `Clean Architecture` `Firestore` `Cloud Functions` `Firebase Auth` `go_router` `Hive` `RevenueCat` `AdMob` `ASO` `CI/CD`
+
+---
+
+## 📊 GitHub
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kaanoztrrk&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaanoztrrk&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kaanoztrrk&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-### 📊 GitHub İstatistikleri
+## 🤝 İletişim
 
-![](https://github-readme-stats.vercel.app/api?username=kaanoztrrk&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)
-![](https://github-readme-streak-stats.herokuapp.com/?user=kaanoztrrk&theme=tokyonight&hide_border=true)
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kaanoztrrk&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+Freelance proje, iş birliği veya sadece Flutter üzerine konuşmak için:
 
-<sub>README, <a href="https://gprm.itsvg.in">GPRM</a> ile oluşturulmuştur.</sub>
+<p>
+  <a href="https://theviacoder.com"><img src="https://img.shields.io/badge/Web-theviacoder.com-0175C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kaan-ozturk-theviacoder/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:02569B,100:0175C2&height=100&section=footer" width="100%" />
